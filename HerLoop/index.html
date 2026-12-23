@@ -62,7 +62,79 @@
             </div>
           </div>
         </section>
+
+        <section id="features">
+          <h2>Designed for clarity & control</h2>
+          <div>
+            <article>
+              <h3>Smart Cycle Predictions</h3>
+              <p>
+                Calculates upcoming period windows, fertile days, and countdowns
+                from your logged history.
+              </p>
+            </article>
+            <article>
+              <h3>Custom Profile Avatar</h3>
+              <p>
+                Upload and swap your profile picture anytime from the dashboard
+                header.
+              </p>
+            </article>
+            <article>
+              <h3>Full Account Control</h3>
+              <p>
+                Update cycle settings with strict 4-digit year validation or
+                delete your account data anytime.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="how-it-works">
+          <h2>How it works</h2>
+          <div>
+            <article>
+              <h3>1. Create your profile</h3>
+              <p>
+                Enter your average cycle length, period length, and your last start 
+                date.
+              </p>
+            </article>
+
+             <article>
+               <h3>2. Tap dates to log</h3>
+               <p>Record flow, moods, cramps, and notes in seconds.</p>
+             </article>
+            <article>
+               <h3>3. Ask Guide Bot</h3>
+               <p>
+                 Click the floating Guide Bot button on any page for quick
+                 instructions.
+              </p>
+            </article>
+          </div>
+        </section>
       </main>
-    </header>
+      <footer>
+        <span>Cycle Tracker @2026</span>
+        <span>
+          <a href="login.html">Log In</a>
+          <a href="register.html">Register</a>
+        </span>
+      </footer>
+    </div>
+
+    
+    <script type="module">
+      import { initTheme, toggleTheme } from './js/theme.js';
+      import { redirectIfAuthenticated } from './js/auth.js';
+      import { initGuideBot } from './js/guideBot.js';
+
+      initTheme();
+      initGuideBot();
+      document.getElementById('themeToggle').addEventListener('click', toggleTheme);
+
+      await redirectIfAuthenticated('dashboard.html');
+    </script>
   </body>
 </html>
