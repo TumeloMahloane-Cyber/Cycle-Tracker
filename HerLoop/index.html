@@ -5,82 +5,91 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cycle Tracker & Cycle companion</title>
     <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <div>
-      <strong>HerLoop♥</strong>
+      <div class = "landing-shell">
+        <header class = "landing-nav">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <strong>HerLoop♥</strong>
     </div>
 
-    <nav>
+    <nav class="landing-links">
       <a href="#features">Features</a>
       <a href="#how-it-works">How It works</a>
 
-      <button id="themeToggle">Theme</button>
+      <button id="themeToggle" class ="btn-outline" type="button ">Theme</button>
 
-      <a id="authPrimaryLink" href="login.html">Log In</a>
-      <a id="authCreateAccLink" href="register.html">Create Account</a>
+      <a id="authPrimaryLink" class="btn-outline" href="login.html">Log In</a>
+      <a id="authCreateAccLink" class="btn-outline" href="register.html" 
+         style="background: var(--accent); color: var(--accent-text); border-color: var(--accent);">Create Account
+      </a>
     </nav>
+  </header>
 
-    <header>
       <main>
-        <section>
+        <section class="hero-grid">
           <div>
-            <span>Period & Cycle</span>
+            <span class="brand-badge">Period & Cycle</span>
             <h1>No pink Fluff, just your data.</h1>
-            <p>
+            <p class="hero-copy">
               Clean visual markers for logged periods, predictions and fertile
               days without digging through menus or popups. Track your cycle
               with clarity and control.
             </p>
-            <div>
-              <a id="herostartBtn" href="register.html">Start Tracking Free</a>
-              <a href="login.html">Sign In</a>
+            <div class = "hero-actions">
+              <a id="herostartBtn" class="btn-outline" href="register.html" style="padding: 0.75rem 1.25rem; background: var(--accent); color: var(--accent-text); border-color: var(--accent);">Start Tracking Free</a>
+
+              <a class="btn-outline" href="login.html" style="padding: 0.75rem 1.25rem;">Sign In</a>
             </div>
           </div>
 
-          <div>
-            aria-label = "sample Calender preview">
-            <div>
+          <div class="hero-preview" aria-label="sample Calender preview">
+          
+            <div style = "display: flex; justify-content: space-between; align-items: center;">
               <strong>Sample Month preview</strong>
-              <span>Day 9 • Fertile</span>
+
+              <span class="brand-badge">Day 9 • Fertile</span>
             </div>
-            <div>
-              <div>1</div>
-              <div>2💧</div>
-              <div>3💧</div>
-              <div>4</div>
-              <div>5</div>
-              <div>6</div>
-              <div>7</div>
-              <div>8</div>
-              <div>9</div>
-              <div>10</div>
-              <div>11</div>
-              <div>12</div>
-              <div>13</div>
-              <div>14</div>
+
+            <div class="preview-mini-grid">
+              <div class="preview-day">1</div>
+              <div class="preview-day" style="background: var(--period); color: #fff; border-color: var(--period);">2💧</div>
+              <div class="preview-day" style="background: var(--period); color: #fff; border-color: var(--period);">3💧</div>
+              <div class="preview-day">4</div>
+              <div class="preview-day">5</div>
+              <div class="preview-day">6</div>
+              <div class="preview-day">7</div>
+              <div class="preview-day" style="background: var(--fertile-bg); color: var(--fertile); border-color: var(--fertile-border)">8</div>
+              <div class="preview-day" style="background: var(--fertile-bg); color: var(--fertile); border-color: var(--fertile-border)">9</div>
+              <div class="preview-day" style="background: var(--fertile-bg); color: var(--fertile); border-color: var(--fertile-border)">10</div>
+              <div class="preview-day">11</div>
+              <div class="preview-day">12</div>
+              <div class="preview-day">13</div>
+              <div class="preview-day">14</div>
             </div>
           </div>
         </section>
 
-        <section id="features">
+        <section id="features" class="section-block">
           <h2>Designed for clarity & control</h2>
-          <div>
-            <article>
+          <div class="feature-grid">
+            <article class="feature-card">
               <h3>Smart Cycle Predictions</h3>
               <p>
                 Calculates upcoming period windows, fertile days, and countdowns
                 from your logged history.
               </p>
             </article>
-            <article>
+            <article class="feature-card">
               <h3>Custom Profile Avatar</h3>
               <p>
                 Upload and swap your profile picture anytime from the dashboard
                 header.
               </p>
             </article>
-            <article>
+            <article class="feature-card">
               <h3>Full Account Control</h3>
               <p>
                 Update cycle settings with strict 4-digit year validation or
@@ -90,10 +99,10 @@
           </div>
         </section>
 
-        <section id="how-it-works">
+        <section id="how-it-works" class="section-block">
           <h2>How it works</h2>
-          <div>
-            <article>
+          <div class="feature-grid">
+            <article class = feature-card>
               <h3>1. Create your profile</h3>
               <p>
                 Enter your average cycle length, period length, and your last start 
@@ -101,11 +110,11 @@
               </p>
             </article>
 
-             <article>
+             <article class="feature-card">
                <h3>2. Tap dates to log</h3>
                <p>Record flow, moods, cramps, and notes in seconds.</p>
              </article>
-            <article>
+            <article class="feature-card">
                <h3>3. Ask Guide Bot</h3>
                <p>
                  Click the floating Guide Bot button on any page for quick
@@ -115,11 +124,12 @@
           </div>
         </section>
       </main>
-      <footer>
+
+      <footer class="landing-footer">
         <span>Cycle Tracker @2026</span>
         <span>
-          <a href="login.html">Log In</a>
-          <a href="register.html">Register</a>
+          <a href="login.html" style="color: inherit;">Log In</a>
+          <a href="register.html" style="color: inherit;">Register</a>
         </span>
       </footer>
     </div>
