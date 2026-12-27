@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" , intial-scale="1.0" />
+    <title>Create Account - HerLoop</title>
+    <link rel="icon" href="data:," />
+  </head>
+
+  <body>
+    <main>
+      <section>
+        <div>
+          <span> ♥ Period & Cycle Tracker </span>
+          <a> href="index.html"> Home </a>
+        </div>
+
+        <h1>Create account</h1>
+        <p>set up your profile for personalized cycle predictions.</p>
+
+        <form id="registerForm">
+          <div>
+            <label for="fullname">Full name</label>
+            <input
+              type="text"
+              id="fullname"
+              required
+              placeholder="e.g Tumelo Mahloane"
+            />
+          </div>
+
+          <div>
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              required
+              placeholder="you@example.com"
+            />
+          </div>
+
+          <div>
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              required
+              minlength="6"
+              placeholder="Minimum 6 characters"
+            />
+          </div>
+
+          <div>
+            <label for="avgCycleLength"> Cycle Length (days)</label>
+            <input
+              type="number"
+              id="avgCycleLength"
+              value="28"
+              min="20"
+              max="45"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="avgPeriodLength">Period Length (days)</label>
+            <input
+              type="number"
+              id="avgPeriodLength"
+              value="5"
+              min="1"
+              max="10"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="lastPeriodStart">Last Period Start Date</label>
+            <input
+              type="date"
+              id="lastPeriodStart"
+              min="1900-01-01"
+              max="9999-12-31"
+              required
+            />
+          </div>
+
+          <button type="submit">Create Account</button>
+        </form>
+
+        <p id="message"></p>
+
+        <p>
+          Already have an Account?
+          <a href="login.html">Log in</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
