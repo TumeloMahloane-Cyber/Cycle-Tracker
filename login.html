@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log In - Cycle Tracker</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/auth.css" />
+  </head>
+  <body>
+    <main class="auth-wrapper">
+      <section class="auth-card">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.65rem;
+          "
+        >
+          <span class="brand-badge">♥ Period & Cycle Tracker</span>
+          <a
+            href="index.html"
+            class="btn-outline"
+            style="padding: 0.25rem 0.6rem; font-size: 0.78rem"
+            >Home</a
+          >
+        </div>
+        <h1>Welcome back</h1>
+        <p class="auth-subtitle">
+          Sign in to view your cycle calendar and logs.
+        </p>
+
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              required
+              placeholder="you@example.com"
+            />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              required
+              placeholder="******"
+            />
+          </div>
+          <button type="submit" class="btn-primary">Log In</button>
+        </form>
+
+        <p id="message" class="auth-message"></p>
+        <p class="auth-footer">
+          Don't have an account? <a href="register.html">Create one</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
