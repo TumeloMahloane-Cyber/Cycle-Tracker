@@ -5,21 +5,39 @@
     <meta name="viewport" content="width=device-width" , intial-scale="1.0" />
     <title>Create Account - HerLoop</title>
     <link rel="icon" href="data:," />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/auth.css" />
   </head>
 
   <body>
-    <main>
-      <section>
-        <div>
-          <span> ♥ Period & Cycle Tracker </span>
-          <a> href="index.html"> Home </a>
+    <main class="auth-wrapper">
+      <section class="auth-card">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.65rem;
+          "
+        >
+          <span class="brand-badge"> ♥ Period & Cycle Tracker </span>
+          <a
+            href="index.html"
+            class="btn btn-outline"
+            style="padding: 0.25rem 0.6rem; font-size: 0.78rem"
+          >
+            Home
+          </a>
         </div>
 
         <h1>Create account</h1>
-        <p>set up your profile for personalized cycle predictions.</p>
+        <p class="auth-subtitle">
+          Set up your profile for personalized cycle predictions.
+        </p>
 
         <form id="registerForm">
-          <div>
+          <div class="form-group">
             <label for="fullname">Full name</label>
             <input
               type="text"
@@ -29,7 +47,7 @@
             />
           </div>
 
-          <div>
+          <div class="form-group">
             <label for="email">Email</label>
             <input
               type="email"
@@ -39,7 +57,7 @@
             />
           </div>
 
-          <div>
+          <div class="form-group">
             <label for="password">Password</label>
             <input
               type="password"
@@ -50,7 +68,7 @@
             />
           </div>
 
-          <div>
+          <div class="form-row">
             <label for="avgCycleLength"> Cycle Length (days)</label>
             <input
               type="number"
@@ -62,7 +80,7 @@
             />
           </div>
 
-          <div>
+          <div class="form-group">
             <label for="avgPeriodLength">Period Length (days)</label>
             <input
               type="number"
@@ -74,7 +92,7 @@
             />
           </div>
 
-          <div>
+          <div class="form-group">
             <label for="lastPeriodStart">Last Period Start Date</label>
             <input
               type="date"
@@ -85,10 +103,10 @@
             />
           </div>
 
-          <button type="submit">Create Account</button>
+          <button type="submit " class="btn btn-primary">Create Account</button>
         </form>
 
-        <p id="message"></p>
+        <p id="message" class="auth-message"></p>
 
         <p>
           Already have an Account?
